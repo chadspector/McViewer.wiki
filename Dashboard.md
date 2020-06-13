@@ -1,1 +1,2 @@
-hh
+Once on the Dashboard, the user will see a sidebar with the McViewer logo on top, followed by all the different pages a user can click to on the site. 
+The Dashboard shows the users display picture which can be changed on the profile page. A search bar is seen where the user can make their search and be redirected to its results. After searches have been made, the user will be able to view their passed 3 searches as required. These searches are continually updated as the user continues to enjoy their experienced on McViewer!
