@@ -3,4 +3,4 @@ In this project, I created my own version of a YouTube viewer using the Django f
 * [Onboarding Process](https://github.com/chadspector/McViewer/wiki/Onboarding-Process)
 * [Dashboard](https://github.com/chadspector/McViewer/wiki/Dashboard)
 * [My Profile](https://github.com/chadspector/McViewer/wiki/My-Profile)
-* [Networking](https://github.com/chadspector/McViewer/wiki/Networking)
+* [Social Searching](https://github.com/chadspector/McViewer/wiki/Social-Searching)
